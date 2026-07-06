@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Arcade Leaderboard</title>
+  <style>
+    body {
+      font-family: 'Courier New', Courier, monospace;
+      background-color: #0b0c10;
+      color: #66fcf1;
+      padding: 40px;
+    }
+    h1 {
+      text-align: center;
+      color: #1f2833;
+      background-color: #66fcf1;
+      padding: 10px;
+      display: inline-block;
+    }
+    /* This is your target container */
+    .leaderboard-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+      
+    }
+    /* Standard player card */
+    .player-card {
+      background-color: #1f2833;
+      border: 2px solid #45f3ff;
+      padding: 20px;
+      border-radius: 4px;
+    }
+    /* Special class to apply if they broke the record! */
+    .champion-border {
+      border: 4px dashed #f5b041;
+      box-shadow: 0 0 15px #f5b041;
+    }
+    .score {
+      font-size: 28px;
+      color: #ffffff;
+      margin: 10px 0;
+    }
+
+    .score-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 10px;
+  transition: background-color 0.2s ease;
+}
+
+.score-btn:hover {
+  background-color: #0056b3;
+}
+
+.score-btn:active {
+  transform: scale(0.97);
+}
+  </style>
+</head>
+<body>
+
+  <center><h1>ARCADE LEADERBOARD</h1></center>
+  
+  <div class="leaderboard-grid" id="js-leaderboard"></div>
+
+  <script src="arcade.js"></script>
+</body>
+</html>
